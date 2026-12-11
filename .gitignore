@@ -10,3 +10,14 @@ candidate/experiments/baseline_metrics.json
 .env
 __pycache__/
 *.pyc
+
+# Level 3 vision local files
+candidate/vision/.venv/
+candidate/vision/.env
+candidate/vision/__pycache__/
+candidate/vision/tests/__pycache__/
+candidate/vision/sample_frames/
+candidate/vision/sample.mp4
+
+# Generated vision output video
+candidate/vision/out/annotated.mp4

@@ -1,0 +1,14 @@
+{
+  "resolution": "640x480",
+  "warmup_frames": 30,
+  "measured_frames": 500,
+  "average_latency_ms": 7.592,
+  "p95_latency_ms": 10.981,
+  "average_fps": 131.72,
+  "minimum_required_fps": 15,
+  "result": "PASS",
+  "benchmark_scope": "SegmenterTracker.process only",
+  "python_version": "3.13.2",
+  "opencv_version": "5.1.0",
+  "numpy_version": "2.5.5"
+}
